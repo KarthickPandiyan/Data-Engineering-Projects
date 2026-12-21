@@ -5,8 +5,8 @@ A collection of practical Data Engineering projects covering different data inge
 ## Projects
 
 ### Data Ingestion
-- PySpark DT (Direct Transfer)
-- PySpark IDT (Indirect Data Transfer)
+- PySpark Data stitching for multiple file source
+- PySpark Data stitching from table and file source
 - Full Load Ingestion
 - Incremental Load Ingestion
 - API Ingestion
